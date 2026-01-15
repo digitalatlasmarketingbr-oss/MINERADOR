@@ -1,0 +1,5 @@
+{
+  "name": "Mineradora de Ofertas Escaladas (AI)",
+  "description": "Uma ferramenta estilo Ad Library que utiliza IA para simular e gerar estruturas de anúncios vencedores e analisar ofertas.",
+  "requestFramePermissions": []
+}
